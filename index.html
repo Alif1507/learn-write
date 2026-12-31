@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Writewise Academy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">W</span><span>writewise</span></div>
+      <div class="eyebrow">MENU UTAMA</div>
+      <nav id="main-nav"><button class="nav-item active" data-view="dashboard"><span>⌂</span>Beranda</button><button
+          class="nav-item" data-view="roadmap"><span>◈</span>Roadmap</button><button class="nav-item"
+          data-view="practice"><span>✎</span>Praktik</button><button class="nav-item"
+          data-view="project"><span>▣</span>Project akhir</button><button class="nav-item"
+          data-view="badges"><span>✦</span>Badge & awards</button></nav>
+      <div class="eyebrow secondary">LAINNYA</div>
+      <nav><button class="nav-item" data-view="notifications"><span>♢</span>Notifikasi <b
+            class="nav-dot">3</b></button><button class="nav-item"
+          data-view="settings"><span>⚙</span>Pengaturan</button></nav>
+      <div class="sidebar-bottom">
+        <div class="mini-avatar">NA</div>
+        <div><strong>Nadya Arum</strong><small>Peserta · Level 4</small></div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand">writewise</div>
+        <div class="countdown">● <span>Aktivitas berikutnya dalam</span> <strong>02:14:08</strong></div>
+        <div class="top-actions"><button class="icon-btn">⌕</button><button class="icon-btn"
+            id="notifyBtn">♢<i>3</i></button>
+          <div class="avatar">NA</div>
+        </div>
+      </header>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+
+</html>
